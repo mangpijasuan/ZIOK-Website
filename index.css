@@ -98,3 +98,9 @@ html[lang="ctd"] .hero-final-line{display:inline-block;white-space:normal;font-s
 .footer .social-instagramPage{color:#c13584}
 .footer .social-tiktokPage{color:#242424}
 .footer .social-xPage{color:#242424}
+
+.photo-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.photo-gallery figure{margin:0;border:1px solid #dfe5ec;border-radius:8px;overflow:hidden;background:#fff}
+.photo-gallery a{display:grid;place-items:center;aspect-ratio:4/3;background:#f1f4f8}
+.photo-gallery img{display:block;width:100%;height:100%;object-fit:contain}
+.photo-gallery figcaption{padding:10px 14px;font-weight:700}

@@ -9,7 +9,15 @@ const { routeContentPage, contentSitemapEntries } = require('./pages.cjs');
 const { sendBody, bodyTag, sendFileWithCaching } = require('./delivery.cjs');
 
 const root = path.resolve(__dirname, '..');
-const publicFiles = new Set(['index.html', 'leadership.html', 'businesses.html', 'churches.html', 'villages.html', 'governance.html', 'reader.html', 'home.js', 'navigation.js', 'locale.js', 'leadership.js', 'businesses.js', 'churches.js', 'villages.js', 'governance.js', 'community-data.js', 'reader.js', 'media-config.js', 'shared.css', 'print.css', 'content-pages.css', 'base.css', 'directory.css', 'index.css', 'leadership.css', 'governance.css', 'businesses.css', 'churches.css', 'villages.css', 'reader.css', 'error.css', 'ziok-logo-160.webp', 'ziok-logo.png', 'ziok-logo-512.webp', 'ziok-social.jpg', 'favicon.ico', 'favicon-48.png', 'favicon-192.png', 'apple-touch-icon.png', 'robots.txt', 'sitemap.xml']);
+const publicFiles = new Set([
+  'legacy-gallery-community-interview.webp',
+  'legacy-gallery-cultural-celebration.webp',
+  'legacy-gallery-community-gathering.webp',
+  'legacy-gallery-zomi-national-day-2026.webp',
+  'legacy-gallery-welcome-banner.webp',
+  'legacy-gallery-legacy-event-banner.webp',
+  'legacy-gallery-community-programs-graphic.webp',
+  'index.html', 'leadership.html', 'businesses.html', 'churches.html', 'villages.html', 'governance.html', 'reader.html', 'home.js', 'navigation.js', 'locale.js', 'leadership.js', 'businesses.js', 'churches.js', 'villages.js', 'governance.js', 'community-data.js', 'reader.js', 'media-config.js', 'shared.css', 'print.css', 'content-pages.css', 'base.css', 'directory.css', 'index.css', 'leadership.css', 'governance.css', 'businesses.css', 'churches.css', 'villages.css', 'reader.css', 'error.css', 'ziok-logo-160.webp', 'ziok-logo.png', 'ziok-logo-512.webp', 'ziok-social.jpg', 'favicon.ico', 'favicon-48.png', 'favicon-192.png', 'apple-touch-icon.png', 'robots.txt', 'sitemap.xml']);
 const mime = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg', '.ico': 'image/x-icon', '.pdf': 'application/pdf', '.txt': 'text/plain; charset=utf-8', '.xml': 'application/xml; charset=utf-8' };
 const headers = {
   'X-Content-Type-Options': 'nosniff', 'X-Frame-Options': 'DENY', 'Referrer-Policy': 'strict-origin-when-cross-origin',
